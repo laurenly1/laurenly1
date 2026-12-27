@@ -1,16 +1,40 @@
-## Hi there 👋
+# Lauren Atkens
 
-<!--
-**laurenly1/laurenly1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity · Governance, Risk & Compliance · Technology Risk**
 
-Here are some ideas to get you started:
+I have professional experience in regulated banking operations, with a foundation in internal controls, transaction accuracy, policy compliance, and cybersecurity risk management. My military leadership experience includes operational coordination, SOP development, and personnel accountability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am pursuing an M.S. in Cybersecurity & Information Assurance and am interested in GRC, technology risk, compliance, and IT audit opportunities.
+
+[**View my professional portfolio**](https://laurenly1.github.io/atkportfolio/) | [LinkedIn](https://www.linkedin.com/in/lauren-a)
+
+## Areas of focus
+
+- Cybersecurity governance and risk assessment
+- Internal controls, control testing, and exception management
+- NIST RMF, NIST CSF, and NIST SP 800-53
+- IT audit and regulatory compliance
+- Security documentation and technical security labs
+
+## Featured GRC work
+
+| Project | Context |
+| --- | --- |
+| [Enterprise Security Risk Assessment](https://laurenly1.github.io/atkportfolio/work/enterprise-risk/) | WGU academic project |
+| [Security Governance and Business Impact](https://laurenly1.github.io/atkportfolio/work/security-governance/) | WGU academic project |
+| [Operation Data Fortress](https://laurenly1.github.io/atkportfolio/work/data-fortress/) | Team capstone — Program Manager |
+| [Fair Lending Risk Assessment](https://laurenly1.github.io/atkportfolio/work/fair-lending/) | Independent, AI-assisted simulation using fictional data |
+| [Compliance Control Testing](https://laurenly1.github.io/atkportfolio/work/control-testing/) | Independent, AI-assisted simulation using fictional data |
+
+Each case study includes its approach, findings, limitations, and downloadable work samples. The academic and simulated projects are not employer work.
+
+## Education & leadership
+
+- M.S. Cybersecurity & Information Assurance — Western Governors University (in progress)
+- B.A.T. Cybersecurity — Collin College
+- A.A.S. Information Systems – Cybersecurity — Collin College
+- Second Lieutenant, Texas Army National Guard
+
+## Additional project
+
+[Sample Travel Website](https://laurenly1.github.io/sampletravel/) — A front-end travel agency demonstration built with HTML, CSS, and JavaScript. [View source](https://github.com/laurenly1/sampletravel). Not a live booking service; the forms are illustrative.
