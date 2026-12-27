@@ -28,6 +28,12 @@ I am pursuing an M.S. in Cybersecurity & Information Assurance and am interested
 
 Each case study includes its approach, findings, limitations, and downloadable work samples. The academic and simulated projects are not employer work.
 
+### GitHub workpapers
+
+- [Enterprise cybersecurity risk assessment](https://github.com/laurenly1/enterprise-cyber-risk-assessment) — risk register and proposed control validation, adapted from the academic case.
+- [Compliance control testing](https://github.com/laurenly1/compliance-control-testing) — synthetic audit workpaper, exception tracker and proposed retest plan.
+- [Fair lending risk assessment](https://github.com/laurenly1/fair-lending-risk-assessment) — fictional lifecycle risk register and approval-rate analysis.
+
 ## Education & leadership
 
 - M.S. Cybersecurity & Information Assurance — Western Governors University (in progress)
